@@ -18,34 +18,47 @@ If the brief is wrong, say so in a few words ("no, it's for customers") and Clau
 
 ## Install in Claude Code
 
-Unzip `prompt-forge.zip`, then run this in the terminal from the folder that contains `prompt-forge`:
+Inside a Claude Code session, run:
 
 ```
-claude plugin marketplace add ./prompt-forge
-claude plugin install prompt-forge@prompt-forge-market
+/plugin marketplace add deep-khimani/prompt-forge
+/plugin install prompt-forge@prompt-forge-market
 ```
 
-Keep the folder where it is, because Claude Code reads the plugin from there. To try it for one session without installing, run `claude --plugin-dir ./prompt-forge`.
+In the VS Code extension, type `/plugins` instead, add `deep-khimani/prompt-forge` on the **Marketplaces** tab, then install Prompt Forge from the **Plugins** tab.
 
-Then start Claude Code and turn on automatic mode:
+Then start a new session and turn on automatic mode:
 
 ```
 /output-style prompt-forge:auto
 ```
 
-That covers the current project. To use it everywhere, add this to `~/.claude/settings.json`:
+That covers the current project. To use it everywhere, add this setting to `~/.claude/settings.json`, keeping what is already there:
 
 ```json
 { "outputStyle": "prompt-forge:auto" }
 ```
 
-To turn it off: `/output-style default`.
+To turn it off in a project: `/output-style default`. If you added the setting above, remove it to turn it off everywhere.
 
-`/output-style` needs Claude Code 2.1.269 or later. Run `claude update` if the command is missing.
+`/output-style` needs Claude Code 2.1.269 or later. Run `claude update` if the command is missing. In the VS Code extension you can also pick the style from the `/` menu, under **Output styles**.
+
+### From a local copy
+
+If you cloned this repository, run these in a terminal from its top folder instead:
+
+```
+claude plugin marketplace add ./
+claude plugin install prompt-forge@prompt-forge-market
+```
+
+Keep the folder where it is, because Claude Code reads the plugin from there. To try it for one session without installing, run `claude --plugin-dir ./prompt-forge`.
 
 ## Install in the Claude app
 
-Open Plugins, choose Add, then Upload plugin, and select `prompt-forge.plugin`. Output styles only work in Claude Code, so automatic mode is not available in the app. Use the commands below, or say "make a prompt from this and run it".
+Open **Customize > Plugins**, choose **Add**, then **Add marketplace**, enter `deep-khimani/prompt-forge`, and install Prompt Forge from it. On Team and Enterprise plans, an owner controls whether members can add their own plugins.
+
+Output styles only work in Claude Code, so automatic mode is not available in the app. Use the commands below, or say "make a prompt from this and run it".
 
 A plugin added to your account also reaches Claude Code the next time it starts, so you normally need only one of the two installs.
 
