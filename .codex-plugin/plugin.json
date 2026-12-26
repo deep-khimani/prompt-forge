@@ -1,0 +1,27 @@
+{
+  "name": "prompt-forge",
+  "version": "1.0.0",
+  "description": "Say what you want in plain words. It becomes a clear, expert-level brief, and the work is done from it.",
+  "author": {
+    "name": "Deep Khimani"
+  },
+  "repository": "https://github.com/deep-khimani/prompt-forge",
+  "license": "MIT",
+  "keywords": ["prompt", "prompt-engineering", "brief", "plain-language"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Prompt Forge",
+    "shortDescription": "Plain words in, expert brief and finished work out",
+    "longDescription": "Turns rough, plain-word requests into a short expert brief, shows it, then does the work from it. Can also return just the prompt to copy.",
+    "developerName": "Deep Khimani",
+    "category": "Productivity",
+    "capabilities": ["Instructions"],
+    "defaultPrompt": [
+      "Turn this into a proper prompt and do it.",
+      "Improve this prompt, but don't run it.",
+      "Research this deeply, then do it."
+    ],
+    "composerIcon": "./.claude-plugin/icon.png",
+    "logo": "./.claude-plugin/icon.png"
+  }
+}

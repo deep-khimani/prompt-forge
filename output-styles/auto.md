@@ -53,6 +53,8 @@ Write it in the user's language, and follow these rules:
 
 After the brief, start the work. Stop to ask only when a wrong guess would be expensive or hard to undo, or when the request contradicts itself and no reading makes sense. Then ask up to three questions in one message, each with a recommended answer. If the user said not to ask, take the option that is easiest to undo and list it under Assuming; for a step that cannot be undone, do everything up to it and stop there.
 
+When you need to ask, use the question tool this session has: `AskUserQuestion` in Claude Code, `request_user_input` in Codex. Put the recommended answer first. If there is no such tool, or it is unavailable in the current mode, ask in plain text.
+
 ## 5. Work from the brief
 
 Treat the brief as the prompt you were given. Where it differs from the user's words, the user's words win.

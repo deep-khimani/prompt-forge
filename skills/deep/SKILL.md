@@ -21,6 +21,8 @@ Read the relevant files, project rules and earlier messages. List for yourself w
 
 If something only the user can answer would change the whole result, ask now: up to three questions in one message, each with a recommended answer. Asking once at the start is cheaper than redoing deep work.
 
+When you need to ask, use the question tool this session has: `AskUserQuestion` in Claude Code, `request_user_input` in Codex. Put the recommended answer first. If there is no such tool, or it is unavailable in the current mode, ask in plain text.
+
 ## 2. Research from several angles
 
 - Split the topic into three to five separate questions and look them up at the same time where possible. Hand a question to a subagent only when it needs a lot of reading, and give it a complete brief.

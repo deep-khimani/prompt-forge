@@ -64,6 +64,8 @@ If the input is unusual (several tasks at once, contradictions, mixed languages,
 
 Start the work right after the brief. Ask first only when a wrong guess would be expensive or hard to undo, or no sensible reading exists: up to three questions in one message, each with a recommended answer.
 
+When you need to ask, use the question tool this session has: `AskUserQuestion` in Claude Code, `request_user_input` in Codex. Put the recommended answer first. If there is no such tool, or it is unavailable in the current mode, ask in plain text.
+
 ## 5. Work from it
 
 Treat the brief as the prompt you were given; where it differs from the user's words, the user's words win. Read before describing, look up facts that may have changed, and work out numbers with a tool. Give any subagent the full brief for its part, because it cannot see this conversation. Test each Done when item once, and again only after a change that affects it.
