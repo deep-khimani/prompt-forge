@@ -52,7 +52,7 @@ claude plugin marketplace add ./
 claude plugin install prompt-forge@prompt-forge-market
 ```
 
-Keep the folder where it is, because Claude Code reads the plugin from there. To try it for one session without installing, run `claude --plugin-dir ./prompt-forge`.
+Keep the folder where it is, because Claude Code reads the plugin from there. To try it for one session without installing, run `claude --plugin-dir ./`.
 
 ## Install in the Claude app
 
@@ -104,7 +104,7 @@ Prompt Forge has no hooks and no scripts, so it cannot block anything or slow Cl
 The `evals` folder holds test cases that compare Claude with and without the plugin:
 
 ```
-claude plugin eval ./prompt-forge --runs 1
+claude plugin eval ./ --runs 1
 ```
 
 This makes real model calls that count toward your usage. The tests cover the commands. Automatic mode has to be tried by hand, because a test run cannot select an output style.
