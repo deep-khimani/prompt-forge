@@ -1,0 +1,11 @@
+{
+  "name": "prompt-forge",
+  "displayName": "Prompt Forge",
+  "version": "1.0.0",
+  "description": "Say what you want in plain words. Claude turns it into a clear, expert-level brief, shows it to you, then does the work from it.",
+  "author": {
+    "name": "Deep Khimani"
+  },
+  "license": "MIT",
+  "keywords": ["prompt", "prompt-engineering", "output-style", "brief", "plain-language"]
+}

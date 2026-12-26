@@ -1,0 +1,14 @@
+{
+  "name": "prompt-forge-market",
+  "description": "Prompt Forge: plain words in, expert-level brief and finished work out.",
+  "owner": {
+    "name": "Deep Khimani"
+  },
+  "plugins": [
+    {
+      "name": "prompt-forge",
+      "source": "./",
+      "description": "Turns plain-word requests into a clear brief, shows it, then does the work from it."
+    }
+  ]
+}
